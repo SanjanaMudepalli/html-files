@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form action="https://www.google.com" method="get">
+        <p>
+            <input type="text" placeholder="Enter your name" name="name" />
+        </p>
+        <p>
+            <input type="email" placeholder="Enter mail" name="mail" />
+        </p>
+        <p>
+            <input type="password" placeholder="Enter password" name="password" />
+        </p>
+<!-- Radio -->
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        <input type="radio" name="gender" value="female" id="female">
+        <label for="female">Female</label><br><br>
+<!-- Checkbox -->
+        <input type="checkbox" value="10th" id="10th">
+        <label for="10th">10th</label>
+        <input type="checkbox" value="inter" id="inter">
+        <label for="inter">Inter</label>
+        <input type="checkbox" value="diploma" id="diploma">
+        <label for="diploma">Diploma</label>
+        <input type="checkbox" value="graduation" id="grad">
+        <label for="grad">Graduation</label><br><br>
+<!-- dropdown -->
+        <select name="city" id="">
+            <option value="">Select your city</option>
+            <option value="Hyderabad">Hyderabad</option>
+            <option value="Karimnagar">Karimnagar</option>
+            <option value="Vijayawada">Vijayawada</option>
+        </select><br><br>
+
+<!-- Date -->
+        Date of birth
+        <input type="date" name="dob"/><br><br>
+
+<!-- file -->
+        <input type="file" name="resume">
+
+        <br><br><button type="submit">Submit</button>
+
+    </form>
+</body>
+
+</html>
+
+
+
+<!-- 
+1. In front end we are going to take information from users usinginput fields, dropdown and 
+we are going to wrap that content inside form tag.
+2. This form is going to carry action attribute which helps to send data to backend and method attributes which definesget, post, put or delete
+
+***********input field***********
+1. To take a value from user we use type attribute
+2. type attribute has following values
+       text, number, radio, checkbox, dropdown, date, file, email, password, button, reset, submit
+3. placeholder attribute provides basic information like what type of data we are going to store in an input field
+4. name attribute gives a uniqueness to be used in the backend
+5. required attribute makes an input field mandatory
+-->
+
+
+<!-- 
+name -> unique
+value -> value given from user
+id -> for label
+
+
+radio -> same name
+checkbox -> different name
+dropdown -> single name in select
+-->
